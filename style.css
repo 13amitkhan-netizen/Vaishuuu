@@ -1,0 +1,229 @@
+/* ==========================
+   Premium White + Gold Theme
+   ========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Great+Vibes&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ffffff,#fdf8ef,#fffefc);
+    color:#222;
+    overflow:hidden;
+}
+
+/* Floating Glow */
+
+.stars{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background-image:
+    radial-gradient(circle,#d4af37 1px,transparent 1px),
+    radial-gradient(circle,#ffffff 2px,transparent 2px);
+    background-size:90px 90px,160px 160px;
+    animation:float 20s linear infinite;
+    opacity:.45;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-90px);
+    }
+}
+
+/* Pages */
+
+.page{
+    position:absolute;
+    inset:0;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:35px;
+    text-align:center;
+}
+
+.page.active{
+    display:flex;
+    animation:fade .9s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Heading */
+
+.title{
+    font-family:'Great Vibes',cursive;
+    font-size:70px;
+    color:#b68d2b;
+    text-shadow:0 0 20px rgba(212,175,55,.35);
+}
+
+.title span{
+    color:#d4af37;
+}
+
+.subtitle{
+    margin-top:18px;
+    color:#666;
+    font-size:18px;
+    max-width:500px;
+}
+
+/* Buttons */
+
+button{
+    margin-top:35px;
+    border:none;
+    outline:none;
+    padding:15px 38px;
+    border-radius:999px;
+    cursor:pointer;
+    background:linear-gradient(135deg,#f6d365,#d4af37);
+    color:white;
+    font-size:17px;
+    font-weight:600;
+    transition:.35s;
+    box-shadow:0 12px 35px rgba(212,175,55,.35);
+}
+
+button:hover{
+    transform:translateY(-4px) scale(1.03);
+    box-shadow:0 18px 40px rgba(212,175,55,.45);
+}
+
+/* Cake */
+
+.cake{
+    font-size:120px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+/* Letter */
+
+.letter{
+    margin-top:25px;
+    width:min(700px,92%);
+    background:rgba(255,255,255,.92);
+    border:1px solid rgba(212,175,55,.3);
+    border-radius:24px;
+    padding:35px;
+    box-shadow:0 20px 60px rgba(0,0,0,.08);
+    backdrop-filter:blur(12px);
+}
+
+#typing{
+    color:#444;
+    line-height:1.9;
+    font-size:18px;
+}
+
+/* Gift */
+
+.gift{
+    font-size:130px;
+    animation:giftMove 1.5s infinite;
+}
+
+@keyframes giftMove{
+    25%{transform:rotate(-8deg);}
+    50%{transform:rotate(8deg);}
+    75%{transform:rotate(-8deg);}
+}
+
+#finalMessage{
+    display:none;
+    margin-top:35px;
+    animation:fade 1s ease;
+}
+
+#finalMessage h1{
+    color:#c8a23a;
+    font-family:'Great Vibes',cursive;
+    font-size:58px;
+}
+
+#finalMessage p{
+    margin-top:20px;
+    font-size:18px;
+    color:#555;
+    max-width:650px;
+    line-height:1.8;
+}
+
+#finalMessage h3{
+    margin-top:30px;
+    color:#b68d2b;
+    font-weight:500;
+}
+
+/* Confetti Canvas */
+
+#confetti{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.title{
+    font-size:48px;
+}
+
+.subtitle{
+    font-size:16px;
+}
+
+button{
+    width:90%;
+}
+
+.cake{
+    font-size:90px;
+}
+
+.gift{
+    font-size:95px;
+}
+
+#finalMessage h1{
+    font-size:42px;
+}
+
+#typing{
+    font-size:16px;
+}
+
+}
